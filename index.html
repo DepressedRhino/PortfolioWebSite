@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yovel Dahan · UI/UX &amp; Web Designer</title>
+  <meta name="description" content="Yovel Dahan is a UI/UX and web designer from Haifa who designs clear, enjoyable interfaces, with a background in games and an AI-assisted Figma workflow." />
+  <meta name="theme-color" content="#EEEBE5" />
+  <meta property="og:title" content="Yovel Dahan · UI/UX &amp; Web Designer" />
+  <meta property="og:description" content="Open the box to meet the designer." />
+  <meta property="og:image" content="assets/img/figurine-web-34.webp" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/svg/favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Rubik:wght@400;500;700;800&family=Heebo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+  <link rel="preload" href="assets/models/yovel-web.glb" as="fetch" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add("js","is-closed");if("scrollRestoration" in history)history.scrollRestoration="manual";window.scrollTo(0,0);addEventListener("scroll",function(){if(document.documentElement.classList.contains("is-closed")&&scrollY>0)scrollTo(0,0);},{passive:true});</script>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#glance" data-skip>Skip to content →</a>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="tape" aria-hidden="true"><span></span></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><em class="cursor__label"></em></span></div>
+
+  <!-- NAV -->
+  <header class="nav" data-nav>
+    <a class="nav__brand" href="#top" aria-label="Yovel Dahan, back to top">
+      <span class="nav__hex" aria-hidden="true"></span>Yovel Dahan
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav__links">
+        <li><a href="#work" data-roll>Work</a></li>
+        <li><a href="#services" data-roll>Services</a></li>
+        <li><a href="#about" data-roll>About</a></li>
+        <li><a href="#contact" data-roll>Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero" aria-label="Introduction">
+      <div class="hero__backdrop" aria-hidden="true"><span class="hero__num">01</span><span class="hero__series mono">Yovel Dahan · Series 01 · Designer figurine</span></div>
+      <div class="hero__stage" data-stage tabindex="0" role="button"
+           aria-label="3D box. Drag the lid up or press Enter to open it. Drag the box or use the arrow keys to rotate it.">
+        <canvas class="hero__canvas" data-canvas role="img" aria-label="A closed hexagonal cardboard box with Yovel's name on it"></canvas>
+        <img class="hero__fallback" src="assets/img/figurine-web-34.webp" alt="3D figurine of Yovel with curly hair, a black hoodie, grey cargo pants and white sneakers" hidden />
+        <div class="hero__loader" data-loader><span>Loading…</span></div>
+      </div>
+
+      <div class="hint" data-hint aria-hidden="true">
+        <span class="hint__arrow">↑</span>
+        <span class="hint__text">Drag the lid up to open</span>
+        <span class="hint__sub">or drag the box to rotate it</span>
+      </div>
+
+      <div class="reveal" data-reveal aria-hidden="true">
+        <span class="reveal__label mono" data-r-label>You unboxed</span>
+        <span class="reveal__name" data-r-name>UI/UX Designer</span>
+        <span class="reveal__edition mono" data-r-edition>Edition 01</span>
+        <span class="reveal__stamp" data-r-stamp>Common</span>
+        <span class="reveal__ability" data-r-ability>Focus: research, user flows and prototypes</span>
+        <span class="reveal__count mono" data-r-count>Editions found: 1 / 4</span>
+        <span class="reveal__dupe mono" data-r-dupe hidden>You've found this one before</span>
+      </div>
+      <div class="flash" data-flash aria-hidden="true"></div>
+      <div class="sr-only" aria-live="polite" data-live></div>
+
+      <div class="hero__copy" data-hero-copy>
+        <p class="chip mono"><span class="chip__dot"></span>Available for work</p>
+        <h1 class="hero__title" data-headline>I design interfaces people <em>enjoy</em> using.</h1>
+        <p class="hero__sub"><b>Yovel Dahan</b> · UI/UX and web designer from Haifa, with a soft spot for games.</p>
+        <p class="hero__ability mono" data-ability-line>Focus: research, user flows and prototypes</p>
+        <div class="hero__ctas">
+          <a class="hero-cta" href="#contact" data-magnet><span class="hero-cta__label">Get in touch</span><span class="hero-cta__arrow" aria-hidden="true"><b>→</b><b>→</b></span></a>
+        </div>
+      </div>
+      <a class="hero__cue mono" href="#work" aria-label="Skip to selected work"><span>Scroll</span><i aria-hidden="true"></i></a>
+
+      <aside class="glass glass--status" data-card-status aria-label="Availability">
+        <p class="mono glass__label"><span class="pulse"></span> Open to roles</p>
+        <p class="glass__big">UI/UX · Web · Game UI</p>
+        <p class="glass__small">Haifa, Israel · open to relocation</p>
+      </aside>
+
+      <aside class="glass glass--pull" data-card-pull aria-label="Your edition">
+        <p class="mono glass__label">Your edition</p>
+        <div class="pull">
+          <span class="pull__thumb" data-pull-thumb></span>
+          <div>
+            <p class="pull__name" data-pull-name>—</p>
+            <p class="pull__meta mono"><span class="rarity" data-pull-rarity>—</span> <span data-pull-count>0 / 4 found</span></p>
+          </div>
+        </div>
+        <button class="pull-again" type="button" data-rebox><span class="spin" aria-hidden="true">↺</span> Open another box</button>
+      </aside>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span>UI/UX DESIGN ◆ WEB DESIGN ◆ GAME UI ◆ PROTOTYPING ◆ DESIGN SYSTEMS ◆ FIGMA ◆ AI-ASSISTED WORKFLOW ◆&nbsp;</span>
+          <span>UI/UX DESIGN ◆ WEB DESIGN ◆ GAME UI ◆ PROTOTYPING ◆ DESIGN SYSTEMS ◆ FIGMA ◆ AI-ASSISTED WORKFLOW ◆&nbsp;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COLLECTION ================= -->
+    <section class="collection" id="collection" aria-label="Your collection">
+      <div class="collection__inner">
+        <div>
+          <p class="label mono">Your collection</p>
+          <p class="collection__count"><span data-col-count>0</span> / 4 collected</p>
+        </div>
+        <ul class="slots" data-slots></ul>
+        <button class="pill pill--ghost" type="button" data-rebox data-squish><span class="spin" aria-hidden="true">↺</span> Open another box</button>
+      </div>
+    </section>
+
+    <!-- ================= AT A GLANCE ================= -->
+    <section class="specs" id="glance" aria-label="At a glance">
+      <div class="specs__panel">
+        <p class="specs__title mono">At a glance</p>
+        <dl class="specs__grid" data-specs></dl>
+        <svg class="specs__barcode" data-barcode viewBox="0 0 120 50" aria-hidden="true"></svg>
+      </div>
+    </section>
+
+    <!-- ================= WORK ================= -->
+    <section class="work-sec" id="work">
+      <header class="section-head">
+        <p class="label mono">Selected work</p>
+        <h2 class="h2">Projects</h2>
+        <p class="section-intro">Four projects, from research to final screens. The NBA app also runs live on the phone below.</p>
+      </header>
+      <div class="projs" data-works></div>
+      <div class="more">
+        <p class="mono more__label">More work</p>
+        <ul class="more__list" data-more></ul>
+      </div>
+    </section>
+
+    <!-- ================= TRY MY APPS ================= -->
+    <section class="phone-sec" id="try">
+      <header class="section-head">
+        <p class="label mono">Interactive prototype</p>
+        <h2 class="h2">Try my apps</h2>
+        <p class="section-intro">A working phone with my apps. Fantasy NBA is built from my Figma design: scroll, search, filter, open players and change your lineup.</p>
+      </header>
+      <div class="phone-wrap">
+        <div class="phone" data-phone>
+          <span class="phone__btn phone__btn--a" aria-hidden="true"></span><span class="phone__btn phone__btn--b" aria-hidden="true"></span><span class="phone__btn phone__btn--c" aria-hidden="true"></span>
+          <div class="phone__frame">
+            <div class="phone__island" aria-hidden="true"></div>
+            <div class="phone__screen" data-ph-root data-lenis-prevent role="region" aria-label="Interactive phone prototype">
+              <div class="ph-status" aria-hidden="true"><span data-clock>9:41</span><span class="ph-status__icons"><svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2" width="3" height="10" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.5l2.6-3a3.6 3.6 0 0 0-5.2 0zM3.3 6.4a6.6 6.6 0 0 1 9.4 0l1.7-1.9a9.2 9.2 0 0 0-12.8 0zM.2 3A11 11 0 0 1 15.8 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.5" fill="none" stroke="currentColor"/><rect x="2.5" y="2.5" width="16" height="7" rx="2"/><rect x="23.5" y="4" width="2" height="4" rx="1"/></svg></span></div>
+              <div class="ph-views" data-ph-views></div>
+              <div class="ph-toast" data-ph-toast role="status"></div>
+              <button class="ph-home" type="button" data-ph-home aria-label="Go to the home screen"></button>
+            </div>
+          </div>
+        </div>
+        <aside class="phone-panel">
+          <p class="mono phone-panel__label">Open an app</p>
+          <div class="app-pick">
+            <button class="app-pick__btn" type="button" data-launch="nba"><span class="app-ico app-ico--nba" aria-hidden="true"></span><span><b>Fantasy NBA</b><small>Hebrew · right-to-left</small></span></button>
+            <button class="app-pick__btn" type="button" data-launch="cat"><span class="app-ico app-ico--cat" aria-hidden="true"></span><span><b>CaTrip</b><small>Live map · stats</small></span></button>
+            <button class="app-pick__btn" type="button" data-launch="pet"><span class="app-ico app-ico--pet" aria-hidden="true"></span><span><b>Pet Store</b><small>Shop · cart · checkout</small></span></button>
+            <button class="app-pick__btn" type="button" data-launch="game"><span class="app-ico app-ico--game" aria-hidden="true"></span><span><b>Escape My Mind</b><small>My Godot game · playable</small></span></button>
+          </div>
+          <p class="mono phone-panel__label">Things to try</p>
+          <ul class="tries" data-tries>
+            <li data-try="open"><i aria-hidden="true"></i>Open an app from the home screen</li>
+            <li data-try="filter"><i aria-hidden="true"></i>Search or filter the free-agent market</li>
+            <li data-try="draft"><i aria-hidden="true"></i>Add a player to your team (3-step flow)</li>
+            <li data-try="player"><i aria-hidden="true"></i>Open a player's stats page</li>
+          </ul>
+          <p class="phone-panel__note">Concept prototypes built for this site. Names and data are made up.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= WHAT I DO ================= -->
+    <section class="abilities" id="services">
+      <header class="section-head">
+        <p class="label mono">Services</p>
+        <h2 class="h2">What I do</h2>
+        <p class="abilities__intro">Three areas. Pick one.</p>
+      </header>
+      <div class="tabs" role="tablist" aria-label="Areas of work" data-ab-tabs></div>
+      <div class="select" data-select>
+        <div class="select__stage" aria-hidden="true">
+          <div class="select__arch"></div>
+          <span class="select__base"></span>
+          <img class="select__fig" src="assets/img/figurine-web-34.webp" alt="" loading="lazy" />
+          <div class="select__badge" data-ab-icon></div>
+        </div>
+        <article class="select__card" id="ability-panel" role="tabpanel" tabindex="0" data-ab-card>
+          <div data-ab-body>
+            <p class="mono select__no" data-ab-no></p>
+            <h3 class="select__name" data-ab-name></h3>
+            <p class="select__tag" data-ab-tag></p>
+            <ol class="abflow" data-ab-steps aria-label="How I approach it"></ol>
+            <ul class="gear" data-ab-gear aria-label="Typical work"></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="story" id="about">
+      <div class="insert" data-insert>
+        <span class="insert__rings" aria-hidden="true"></span>
+        <div class="insert__panel insert__panel--a">
+          <span class="insert__tape" aria-hidden="true"></span>
+          <p class="label mono">Collector notes · Found inside the box</p>
+          <h2 class="h2">About me</h2>
+          <p class="insert__lead">Curious, hands-on, and always asking why something feels the way it does.</p>
+          <svg class="insert__doodle" viewBox="0 0 120 130" aria-hidden="true" data-doodle></svg>
+        </div>
+        <div class="insert__panel insert__panel--b">
+          <ol class="notes">
+            <li class="note"><span class="mono note__no">Note 01 · How it started</span><p>It started with games. Not just playing them, but noticing <mark>why some menus felt great</mark> and others felt like homework.</p></li>
+            <li class="note"><span class="mono note__no">Note 02 · Finding UX</span><p>That curiosity led me to study UI/UX design for two years at <mark>Sapir College</mark>, where I found a way to combine creativity with problem-solving.</p></li>
+            <li class="note"><span class="mono note__no">Note 03 · How I work</span><p>I learn by doing. I build my own games in <mark>Godot</mark>, model in Blender, and use AI tools like Claude inside my Figma workflow to explore ideas faster.</p></li>
+            <li class="note"><span class="mono note__no">Note 04 · What I believe</span><p>Design isn't only about making things look good. It's about making them <mark>feel right</mark> to the people using them.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TOOLS ================= -->
+    <section class="tools" id="toolkit">
+      <header class="section-head">
+        <p class="label mono">Accessories included</p>
+        <h2 class="h2">My toolkit</h2>
+        <p class="section-intro">The tools that come in the box, and what I use each one for.</p>
+      </header>
+      <div class="tools__row" data-tools></div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="shelf" id="contact">
+      <div class="shelf__copy">
+        <p class="label mono">Contact</p>
+        <h2 class="shelf__title" data-split>Add me to your <em>collection.</em></h2>
+        <p class="shelf__sub">I'm looking for UI/UX, web and game UI roles, in Israel or abroad. Email or LinkedIn, whichever you prefer.</p>
+        <div class="hero__ctas">
+          <a class="pill pill--cta" href="#" data-link="linkedin" target="_blank" rel="noopener" data-squish>Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="pill pill--ghost" href="#" data-link="cv" download data-squish>Download CV <span aria-hidden="true">↓</span></a>
+          <a class="pill pill--ghost" href="#" data-link="behance" target="_blank" rel="noopener" data-squish>Behance <span aria-hidden="true">↗</span></a>
+        </div>
+        <a class="mailbig" href="mailto:Yovel252@gmail.com" data-mailto>
+          <span class="mailbig__label mono">Or write to me</span>
+          <span class="mailbig__addr" data-mail-text>yovel252@gmail.com</span>
+          <span class="mailbig__arrow" aria-hidden="true">↗</span>
+        </a>
+        <button class="textlink" type="button" data-email>Copy email address</button>
+      </div>
+      <div class="contact-fig" aria-hidden="true">
+        <span class="contact-fig__base"></span>
+        <img src="assets/img/figurine-web-34.webp" alt="" loading="lazy" />
+      </div>
+    </section>
+  </main>
+
+  <!-- floating contact tag: hangs on the right edge like a price tag on a collector's box -->
+  <div class="fab" data-fab>
+    <div class="fab__menu" id="fab-menu">
+      <p class="mono">Say hi</p>
+      <a class="fab__mail" href="mailto:Yovel252@gmail.com" data-mailto><b data-mail-text>yovel252@gmail.com</b><span aria-hidden="true">↗</span></a>
+      <div class="fab__row"><a href="#" data-link="linkedin" target="_blank" rel="noopener">LinkedIn ↗</a><button type="button" data-email>Copy email</button></div>
+    </div>
+    <button class="fab__tag" type="button" aria-expanded="false" aria-controls="fab-menu">
+      <span class="fab__hole" aria-hidden="true"></span>
+      <img src="assets/img/figurine-web-face.webp" alt="" width="44" height="44" />
+      <span class="fab__txt">Contact me</span>
+    </button>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__top">
+      <p class="footer__mark" aria-hidden="true">Yovel Dahan</p>
+      <div class="footer__codes">
+        <svg class="footer__barcode" data-barcode viewBox="0 0 120 50" aria-hidden="true"></svg>
+      </div>
+    </div>
+    <div class="footer__print">
+      <p>UI/UX &amp; Web Designer · Haifa, Israel</p>
+      <p>Designed in Figma and built with code, three.js and a little help from AI. The 3D figurines were made with Meshy.</p>
+    </div>
+    <div class="footer__bottom mono">
+      <nav aria-label="Contact" class="footer__links">
+        <a href="#" data-link="linkedin" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#" data-link="behance" target="_blank" rel="noopener">Behance</a>
+        <a href="#" data-link="cv" download>CV</a>
+        <button type="button" data-email>Email</button>
+        <button type="button" data-motion-toggle aria-pressed="false">Motion: on</button>
+      </nav>
+      <p>© <span data-year>2026</span> Yovel Dahan</p>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" data-toast></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
